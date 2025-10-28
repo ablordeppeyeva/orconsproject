@@ -1,0 +1,124 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+
+
+#top {
+    display: flex;
+    justify-content: space-between;
+    background-color: #131a29;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 20px 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    padding: 20px 20px;
+}
+
+.mainpage {
+    background-color: #131a29;
+   padding: 80px 50px 0;
+   height: 50vh;
+   position: relative;
+
+
+}
+
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    max-width:1200px;
+    margin: 0 auto;
+    padding-bottom: 100px;
+    color:white;
+    font-family: Georgia;
+    font-size:50px;
+}
+
+#div1 {
+    color: white;
+}
+
+#div2 {
+    color: white;
+}
+
+#div3 {
+    color: white;
+}
+
+#div4 {
+    color: white;
+}
+
+#div5 {
+    color: white;
+}
+
+#div6 {
+    color: white;
+    background-color: #131a29;
+    border-radius: 30px;
+    border-color: white;
+    border-width: 0.1px;
+    margin-right: 200px;
+    padding-right: 40px;
+    padding-left: 40px;
+    margin-top: 10px;
+}
+
+.orcons {
+    color: blue;
+    font-family: Arial;
+    margin-left: 40px;
+}
+
+.sys {
+    color: green;
+    font-family: Tahoma;
+}
+
+.con {
+    display: block;
+}
+
+.wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    display: block;
+}
+
+.wave path {
+    animation: wave-move 5s ease-in-out infinite;
+}
+
+@keyframes wave-move {
+
+    0%,
+    100% {
+        d: path("M0,40,C300,80,900,0 1200,40 L1200,80 L0,80 Z");
+    }
+
+    50% {
+        d: path("M0,40 C300,0 900,80 1200,40 L1200,80 L0,80 Z")
+    }
+}
+
+.buttom-section{
+    background: white;
+    padding: 40px;
+}
